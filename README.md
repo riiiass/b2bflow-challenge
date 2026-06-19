@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # b2bflow Challenge — Estágio Python
 
 Projeto do desafio técnico da b2bflow: lê contatos do **Supabase** e envia mensagens personalizadas via **Z-API** (WhatsApp).
@@ -116,3 +117,6 @@ python main.py
 - **Z-API** — envio de mensagens via WhatsApp
 - **python-dotenv** — gerenciamento de variáveis de ambiente
 - **requests** — chamadas HTTP para a Z-API
+=======
+# b2bflow-challenge
+>>>>>>> 1243b34ab3d49a841b169f4c4cce29cb24ae1152
